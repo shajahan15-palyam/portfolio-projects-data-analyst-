@@ -18,6 +18,6 @@ python run_analysis.py all
 ```
 Or run one project: `python run_analysis.py restaurant-spending-analysis`. Open its `outputs/dashboard.html` or `outputs/analysis.xlsx`. No separate database server required.
 
-Generated artifacts are excluded from Git; the datasets are supplied by the Python packages. These are historical learning cases, not live corporate data. No native Power BI PBIX is included. [Interview preparation](INTERVIEW_PREP.md) and [Power BI practice](POWER_BI_GUIDE.md).
+The [dataset and dashboard index](DATASETS_AND_DASHBOARDS.md) links to the published CSV and HTML files after the publishing workflow succeeds. Other generated outputs remain excluded from Git. These are historical learning cases, not live corporate data. No native Power BI PBIX is included. [Interview preparation](INTERVIEW_PREP.md) and [Power BI practice](POWER_BI_GUIDE.md).
 
 The portfolio is AI-assisted; reproduce and explain each analysis before presenting it in an interview.
