@@ -1,0 +1,1 @@
+WITH g AS (SELECT zone_id,car_hours,SUM(car_hours) OVER() AS total_hours,DENSE_RANK() OVER(ORDER BY car_hours DESC) AS demand_rank FROM fact) SELECT zone_id,demand_rank,ROUND(100.0*car_hours/total_hours,2) AS share_pct FROM g ORDER BY demand_rank LIMIT 20;

@@ -1,0 +1,13 @@
+{
+  "title": "Historical Stock Performance & Risk Analytics",
+  "source": "https://plotly.com/python-api-reference/generated/plotly.express.data.html#plotly.express.data.stocks",
+  "question": "How did normalized price changes and observed drawdowns differ between tickers in this historical sample?",
+  "finding": "In the bundled sample, the final normalized MSFT value is approximately 1.7882 compared with its starting index of 1.0. This is a historical price-index change, not a forecast or total return.",
+  "limits": "Sample normalized prices, not live quotes or verified dividend-adjusted returns. No fees, dividends or trading recommendation.",
+  "queries": [
+    "period_change",
+    "max_drawdown",
+    "weekly_movements",
+    "index_history"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Real Estate Sales & Market Intelligence",
+  "source": "https://ggplot2.tidyverse.org/reference/txhousing.html",
+  "question": "Where are housing transactions concentrated and how do recorded sales change over time?",
+  "finding": "The original local analysis recorded 4,415,202 sales and approximately $858.5 billion in reported sale value; missing reporting requires caution.",
+  "limits": "Aggregate data with missing sales and volume; a city-level median cannot be averaged into a statewide median. Historical Texas data only.",
+  "queries": [
+    "annual_sales",
+    "city_sales",
+    "annual_growth",
+    "reporting_coverage"
+  ]
+}

@@ -1,0 +1,1 @@
+WITH g AS (SELECT country,MAX(CASE WHEN year=2007 THEN lifeExp END) AS latest,MAX(CASE WHEN year=1952 THEN lifeExp END) AS earliest FROM fact GROUP BY country) SELECT country,ROUND(latest-earliest,2) AS gain_years FROM g ORDER BY gain_years DESC LIMIT 20;

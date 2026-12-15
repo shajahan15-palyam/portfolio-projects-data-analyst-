@@ -1,18 +1,23 @@
 # Data Analyst Portfolio | SQL · Python · Excel
 
-Three reproducible business analytics case studies using historical teaching datasets. AI-assisted learning portfolio for an entry-level analyst.
+Six reproducible analytics case studies using bundled historical teaching datasets. AI-assisted learning portfolio for entry-level analyst roles. Each folder contains business questions, source attribution, limitations and four SQL queries. A shared Python runner generates interactive HTML dashboards, Excel workbooks, CSV query results, cleaned data, SQLite databases and quality audits.
 
-| Case study | Records analyzed | Core skills |
-|---|---:|---|
-| [Real estate market intelligence](real-estate-market-intelligence/) | 8,602 | SQL windows, time series, missing data |
-| [Retail diamond pricing](retail-diamond-pricing/) | 53,920 | Pandas, price segmentation, joins |
-| [Restaurant spending analysis](restaurant-spending-analysis/) | 244 | Revenue KPIs, Excel, SQL |
+| Case study | Dataset size |
+|---|---|
+| [Real Estate Sales & Market Intelligence](real-estate-market-intelligence/) | 8,602 city-month source rows |
+| [Retail Diamond Pricing & Product Analytics](retail-diamond-pricing/) | 53,940 source rows; 53,920 valid dimensions |
+| [Restaurant Revenue & Customer Spending Analytics](restaurant-spending-analysis/) | 244 bills |
+| [Car-Sharing Fleet Utilization Analytics](car-sharing-utilization/) | 249 geographic observations |
+| [Global Health & Economic Development Analytics](global-health-economic-trends/) | 1,704 country-year observations; 142 countries |
+| [Historical Stock Performance & Risk Analytics](historical-stock-performance/) | 105 observations per ticker, six tickers |
 
 ## Run locally
-Clone this repository, open any project folder, install its requirements, then run `python fetch_data.py` and `python analysis.py`. Open the generated `outputs/dashboard.html` in a browser. Open the SQLite database in DB Browser for SQLite.
+```bash
+python -m pip install -r requirements.txt
+python run_analysis.py all
+```
+Or run one project: `python run_analysis.py restaurant-spending-analysis`. Open its `outputs/dashboard.html` or `outputs/analysis.xlsx`. No separate database server required.
 
-Raw datasets and large generated outputs are regenerated locally to keep the repository lightweight and avoid unnecessary redistribution. Historical teaching data is not current commercial data. See each project's source attribution and limitations.
+Generated artifacts are excluded from Git; the datasets are supplied by the Python packages. These are historical learning cases, not live corporate data. No native Power BI PBIX is included. [Interview preparation](INTERVIEW_PREP.md) and [Power BI practice](POWER_BI_GUIDE.md).
 
-[Interview preparation](INTERVIEW_PREP.md) · [Optional Power BI exercise](POWER_BI_GUIDE.md)
-
-No native PBIX is included. Reproduce the analyses and explain your own contributions before presenting them in interviews.
+The portfolio is AI-assisted; reproduce and explain each analysis before presenting it in an interview.

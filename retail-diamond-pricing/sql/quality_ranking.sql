@@ -1,0 +1,1 @@
+WITH g AS (SELECT cut,clarity,AVG(price) AS avg_price,COUNT(*) AS products FROM fact GROUP BY cut,clarity HAVING COUNT(*)>=20) SELECT cut,clarity,ROUND(avg_price,2) AS avg_price,products,DENSE_RANK() OVER(PARTITION BY cut ORDER BY avg_price DESC) AS price_rank FROM g ORDER BY cut,price_rank;

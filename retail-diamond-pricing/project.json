@@ -1,0 +1,13 @@
+{
+  "title": "Retail Diamond Pricing & Product Analytics",
+  "source": "https://ggplot2.tidyverse.org/reference/diamonds.html",
+  "question": "How do product characteristics relate to price?",
+  "finding": "The original local analysis found a median valid-item price of $2,401 and excluded 20 rows with invalid dimensions.",
+  "limits": "Listing prices are not realized sales, margins or causal effects. Product mix confounds comparisons.",
+  "queries": [
+    "cut_prices",
+    "carat_bands",
+    "quality_ranking",
+    "cut_share"
+  ]
+}

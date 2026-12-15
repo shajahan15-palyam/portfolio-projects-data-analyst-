@@ -1,0 +1,13 @@
+{
+  "title": "Global Health & Economic Development Analytics",
+  "source": "https://www.gapminder.org/data/",
+  "question": "How did life expectancy and economic indicators vary across regions and time?",
+  "finding": "In 2007, the unweighted country average life expectancy ranged from about 54.8 years in Africa to 80.7 years in Oceania in this sample.",
+  "limits": "Historical sample of countries and five-year snapshots; unweighted country means are not population-weighted regional estimates. Association is not causation.",
+  "queries": [
+    "life_expectancy_trend",
+    "regional_comparison",
+    "country_progress",
+    "income_health"
+  ]
+}

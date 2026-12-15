@@ -1,0 +1,1 @@
+SELECT CASE WHEN gdpPercap<2000 THEN 'Under 2000' WHEN gdpPercap<10000 THEN '2000–9999' ELSE '10000+' END AS income_band,ROUND(AVG(lifeExp),2) AS country_mean_life_expectancy,COUNT(*) AS countries FROM fact WHERE year=2007 GROUP BY income_band ORDER BY MIN(gdpPercap);

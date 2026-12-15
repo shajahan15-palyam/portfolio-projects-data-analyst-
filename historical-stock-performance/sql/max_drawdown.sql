@@ -1,0 +1,1 @@
+WITH a AS (SELECT ticker,date,price_index,MAX(price_index) OVER(PARTITION BY ticker ORDER BY date ROWS UNBOUNDED PRECEDING) AS peak FROM fact) SELECT ticker,ROUND(100*MIN(price_index/peak-1),2) AS worst_drawdown_pct FROM a GROUP BY ticker ORDER BY worst_drawdown_pct;

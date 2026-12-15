@@ -1,0 +1,1 @@
+SELECT continent,ROUND(AVG(lifeExp),2) AS country_mean_life_expectancy,ROUND(SUM(lifeExp*pop)/SUM(pop),2) AS population_weighted_mean,COUNT(*) AS countries FROM fact WHERE year=2007 GROUP BY continent ORDER BY country_mean_life_expectancy DESC;

@@ -1,0 +1,1 @@
+WITH a AS (SELECT year,SUM(sales) AS sales FROM fact GROUP BY year) SELECT year,sales,ROUND(100.0*(sales-LAG(sales) OVER(ORDER BY year))/NULLIF(LAG(sales) OVER(ORDER BY year),0),2) AS growth_pct FROM a ORDER BY year;

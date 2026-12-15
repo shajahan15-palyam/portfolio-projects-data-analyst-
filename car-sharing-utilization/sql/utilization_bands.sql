@@ -1,0 +1,1 @@
+SELECT CASE WHEN car_hours<500 THEN 'Under 500' WHEN car_hours<1500 THEN '500–1499' ELSE '1500+' END AS band,COUNT(*) AS zones,ROUND(SUM(car_hours),2) AS total_car_hours FROM fact GROUP BY band ORDER BY MIN(car_hours);

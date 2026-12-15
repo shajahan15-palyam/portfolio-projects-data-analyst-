@@ -1,0 +1,1 @@
+WITH a AS (SELECT ticker,price_index,FIRST_VALUE(price_index) OVER(PARTITION BY ticker ORDER BY date) AS first_index,ROW_NUMBER() OVER(PARTITION BY ticker ORDER BY date DESC) AS r FROM fact) SELECT ticker,ROUND(100*(price_index/first_index-1),2) AS price_change_pct FROM a WHERE r=1 ORDER BY price_change_pct DESC;

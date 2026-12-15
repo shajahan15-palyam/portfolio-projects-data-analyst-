@@ -1,0 +1,13 @@
+{
+  "title": "Restaurant Revenue & Customer Spending Analytics",
+  "source": "https://search.r-project.org/CRAN/refmans/reshape/html/tips.html",
+  "question": "Which recorded meal periods and party sizes have higher check values?",
+  "finding": "The original local analysis recorded $4,827.77 in bill revenue, $19.79 per check and a weighted tip rate of 15.2%.",
+  "limits": "One historical waiter sample without dates, menu items or operating costs. Recorded revenue is not full restaurant revenue.",
+  "queries": [
+    "day_revenue",
+    "meal_checks",
+    "party_spending",
+    "meal_revenue_share"
+  ]
+}

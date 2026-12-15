@@ -1,0 +1,1 @@
+WITH a AS (SELECT ticker,date,price_index,LAG(price_index) OVER(PARTITION BY ticker ORDER BY date) AS prior FROM fact) SELECT ticker,COUNT(prior) AS intervals,ROUND(100.0*AVG(CASE WHEN prior IS NOT NULL THEN CASE WHEN price_index>prior THEN 1.0 ELSE 0.0 END END),2) AS positive_interval_pct FROM a GROUP BY ticker;
